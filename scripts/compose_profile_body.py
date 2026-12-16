@@ -114,7 +114,7 @@ Two application replicas behind Nginx, PostgreSQL, Redis and recurring encrypted
 
 </details>
 
-[**ROLLFORWARD → live**](https://rollforward-engine.onrender.com) · [decisions](https://github.com/ReaperXD67/rollforward-optimistic-engine/blob/main/DECISIONS.md)<br>
+[**ROLLFORWARD → live**](https://rollforward-engine.onrender.com) (first load takes about 15 seconds) · [decisions](https://github.com/ReaperXD67/rollforward-optimistic-engine/blob/main/DECISIONS.md)<br>
 [**Revive → live**](https://revive-revenue.vercel.app) · [source](https://github.com/ReaperXD67/revive-ai)<br>
 [**AtlasForge AI → source**](https://github.com/ReaperXD67/atlasforge-ai) · [architecture](https://github.com/ReaperXD67/atlasforge-ai/blob/main/ARCHITECTURE.md)
 
