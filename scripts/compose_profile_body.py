@@ -78,20 +78,20 @@ One source workspace at a time. The semantic cache is instance-local; multiple i
 <details open>
 <summary><strong>MinePulse / KarixMC · product + trust-boundary film · collapse to hide motion</strong></summary>
 
-'''+picture('showcase-karixmc','MinePulse / KarixMC, live on VPS. A real existing KarixMC interface capture leads a green signed-event bridge from the Paper plugin through API and server-side ledger to the delivery receipt journal. The motion is an illustrative source explanation, not live network telemetry; capture values are part of the recorded image.')+'''
+'''+picture('showcase-karixmc','MinePulse / KarixMC. A real existing KarixMC interface capture leads a green signed-event bridge from the Paper plugin through API and server-side ledger to the delivery receipt journal. The motion is an illustrative source explanation, not live network telemetry; capture values are part of the recorded image.')+'''
 
 </details>
 
-**[MinePulse / KarixMC](https://github.com/ReaperXD67/MinePulse) · Live on VPS.** Signed game events, server-side rewards and recorded delivery receipts connect play to the web.
+**[MinePulse / KarixMC](https://github.com/ReaperXD67/MinePulse) · Main site on a VPS, with a backup demo.** Signed game events, server-side rewards and recorded delivery receipts connect play to the web.
 
-[Explore KarixMC](https://karixmc.pl) · [Source](https://github.com/ReaperXD67/MinePulse) · [Paper plugin](https://karixmc.pl/plugin) · [Security boundary](https://github.com/ReaperXD67/MinePulse/blob/main/SECURITY.md) · [Production runbook](https://github.com/ReaperXD67/MinePulse/blob/main/PRODUCTION_RUNBOOK.md)
+[Open the demo (backup link)](https://karixmc.vercel.app) · [Main site](https://karixmc.pl), offline for now · [Source](https://github.com/ReaperXD67/MinePulse) · [Paper plugin](https://karixmc.vercel.app/plugin) · [Security boundary](https://github.com/ReaperXD67/MinePulse/blob/main/SECURITY.md) · [Production runbook](https://github.com/ReaperXD67/MinePulse/blob/main/PRODUCTION_RUNBOOK.md)
 
 <details>
 <summary>KarixMC engineering, stack & honest scope</summary>
 
 Next.js / Java / Paper / PostgreSQL / Redis / Nginx. Verified playtime, reward ledgers, server stores and a Paper plugin. HMAC-signed events cross the game/API boundary; expiring purchase claims and a plugin-side receipt journal handle acknowledgements. Remembering delivered commands makes recovery safer when an acknowledgement is lost.
 
-Two application replicas behind Nginx, PostgreSQL, Redis and recurring encrypted backups. Campaign-credit purchases are manually confirmed; automated payment checkout is not connected. Deployment is not a claim of customer scale. [Current implementation](https://github.com/ReaperXD67/MinePulse#plugin-api).
+The main site runs as two application replicas behind Nginx, with PostgreSQL, Redis and recurring encrypted backups. The backup demo runs on Vercel and Neon with sample data and no Minecraft server. Campaign-credit purchases are manually confirmed; automated payment checkout is not connected. Deployment is not a claim of customer scale. [Current implementation](https://github.com/ReaperXD67/MinePulse#plugin-api).
 
 </details>
 

@@ -157,7 +157,7 @@ def karix(mobile=False):
     w,h=(600,1170) if mobile else (1280,1000)
     s=''
     if mobile:
-        s+=text(30,75,'KARIXMC',66)+text(30,123,'MINEPULSE / LIVE ON VPS',28,GREEN)
+        s+=text(30,75,'KARIXMC',66)+text(30,123,'MINEPULSE / NEXT.JS + PAPER',28,GREEN)
         s+=image(KARIX,22,165,556,348,sweep=True)
         s+=text(30,572,'Play crosses a',45)+text(30,625,'trust boundary.',45)
         for n,(y,label,note) in enumerate([(700,'PAPER PLUGIN','HMAC + nonce'),(855,'API + LEDGER','server-side rewards'),(1010,'RECEIPT JOURNAL','remember delivery')]):
@@ -167,7 +167,7 @@ def karix(mobile=False):
         s+=flow('M555 1055H580V744H555',GREEN,12)+pulse('M555 1055H580V744H555',GREEN,12,8,4)
         s+=text(30,1145,'Receipt returns. Delivery is remembered.',26,GREEN)
     else:
-        s+=text(40,87,'KARIXMC',76)+text(1240,75,'MINEPULSE / LIVE ON VPS',25,GREEN,'end')
+        s+=text(40,87,'KARIXMC',76)+text(1240,75,'MINEPULSE / NEXT.JS + PAPER',25,GREEN,'end')
         # Real capture owns the stage; the lower band exposes its boundary.
         s+=image(KARIX,30,120,1220,593,sweep=True)
         s+=text(40,759,'Play crosses a trust boundary.',40)
