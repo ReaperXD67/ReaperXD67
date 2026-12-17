@@ -137,7 +137,7 @@ The main site runs as two application replicas behind Nginx, with PostgreSQL, Re
 
 [**ROLLFORWARD → live**](https://rollforward-engine.onrender.com) (first load takes about 15 seconds) · [decisions](https://github.com/ReaperXD67/rollforward-optimistic-engine/blob/main/DECISIONS.md)<br>
 [**Revive → live**](https://revive-revenue.vercel.app) · [source](https://github.com/ReaperXD67/revive-ai)<br>
-[**AtlasForge AI → source**](https://github.com/ReaperXD67/atlasforge-ai) · [architecture](https://github.com/ReaperXD67/atlasforge-ai/blob/main/ARCHITECTURE.md)
+**AtlasForge AI** · private source
 
 <details>
 <summary>Secondary systems, constraints & lower-level explorations</summary>
