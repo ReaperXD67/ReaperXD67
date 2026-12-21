@@ -153,7 +153,7 @@ The main site runs as two application replicas behind Nginx, with PostgreSQL, Re
 - **micro1:** worker orchestration and modular cell components for a self-adaptive AI architecture.
 - **Independent development:** applied LLM products, automation, APIs and training/inference workflows.
 
-**B.Sc. Computer Science**, Scaler School of Technology with BITS Pilani · Aug 2024–Sep 2028.
+**B.Sc. Computer Science**, Scaler School of Technology with BITS Pilani · Aug 2024–Aug 2027.
 
 Certified Freelance AI / Machine Learning Developer · micro1 · March 11, 2026. [View the supplied certificate](https://aman-kumar-ai-portfolio.vercel.app/assets/micro1-certification.jpg).
 
