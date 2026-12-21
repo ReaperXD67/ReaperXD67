@@ -7,23 +7,23 @@
   "variants": [
     {
       "file": "identity-portrait.svg",
-      "bytes": 554130,
-      "sha256": "20f7c7045ae6f1ff36442f136e088b7b171b4fb66f95e9b677a6aa764cef2335"
+      "bytes": 565535,
+      "sha256": "1e61dc012ff6b5b4c221073ffd52ee5cb7ebf233614d8c1ef9388d77550f383e"
     },
     {
       "file": "identity-portrait-still.svg",
-      "bytes": 498690,
-      "sha256": "9480f7eef6a5fd0e71d207da9b6d2a9485739813d3b5c202d7d50cc2e0ff199b"
+      "bytes": 510095,
+      "sha256": "bd1a5a6cd03aa47454bbe0d61454a2522ea53e3a88fc7bdc7e71c08f26b76d8e"
     },
     {
       "file": "identity-portrait-mobile.svg",
-      "bytes": 459733,
-      "sha256": "2ee3a0d44a428f756957752b3a3c52c8027fe2aa97a47442eac7b3272769cfef"
+      "bytes": 471138,
+      "sha256": "75a3f8e2e9b05f8f5ada72d213bfdb559e37bd25aaee70ce11838e441c3b9f00"
     },
     {
       "file": "identity-portrait-mobile-still.svg",
-      "bytes": 405063,
-      "sha256": "ac7981f081b08d3502a1c7d84d403bd579146a85cfa8623feac0e5a394330fd5"
+      "bytes": 416468,
+      "sha256": "39bec7f3be3f5bf60dfdabcfbf036761bdb3324b3b2993277b467aefab64e63f"
     }
   ]
 }

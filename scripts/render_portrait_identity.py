@@ -84,7 +84,7 @@ def header(mobile=False, still=False):
         s += text(34, 885, 'AI ENGINEER &', 34)
         s += text(34, 931, 'FULL-STACK DEVELOPER', 34)
         s += '<path d="M34 958H606" stroke="#374136"/>'
-        s += text(34, 991, 'BUILDING AT SIP', 17, ACID)
+        s += text(34, 991, 'BUILDING AT BOSSTON GROUP', 17, ACID)
         s += text(606, 991, 'PREVIOUSLY micro1', 17, MUTED, 'end')
     else:
         s += text(1246, 40, 'BENGALURU, INDIA / OPEN TO OPPORTUNITIES', 16, MUTED, 'end')
@@ -97,10 +97,10 @@ def header(mobile=False, still=False):
         s += f'<image x="710" y="80" width="500" height="500" href="{PHOTO_URI}"/>'
         s += ribbon(False, still)
         s += '<path d="M40 677H1240" stroke="#374136"/>'
-        s += text(40, 706, 'BUILDING AT SIP', 16, ACID)
+        s += text(40, 706, 'BUILDING AT BOSSTON GROUP', 16, ACID)
         s += text(1240, 706, 'PREVIOUSLY AI ENGINEER INTERN / micro1', 16, MUTED, 'end')
     title = 'Aman Kumar — AI Engineer and Full-Stack Developer'
-    description = 'The approved, unchanged yellow-kurta portrait leads an original editorial identity. A bright current sampled from the photograph travels from its right edge. Bengaluru; building at SIP; previous AI Engineer Intern at micro1. The particle animation is decorative, not telemetry.'
+    description = 'The approved, unchanged yellow-kurta portrait leads an original editorial identity. A bright current sampled from the photograph travels from its right edge. Bengaluru; building at Bosston Group; previous AI Engineer Intern at micro1. The particle animation is decorative, not telemetry.'
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">{title}</title><desc id="desc">{description}</desc>{s}</svg>'
 
 

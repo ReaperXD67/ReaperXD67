@@ -143,7 +143,7 @@ The main site runs as two application replicas behind Nginx, with PostgreSQL, Re
 </details>
 
 **Bosston Group** · AI Developer, Autonomous Systems · Nov 2026–Present<br>
-**SIP Organization** · Project Lead Developer Intern · Jul 2026–Present<br>
+**SIP Organization** · Project Lead Developer Intern · Jul 2026–Nov 2026<br>
 **micro1** · AI Engineer Intern · Aug 2025–Jul 2026<br>
 **Independent AI / ML Developer** · 2025–Present
 

@@ -8,7 +8,7 @@
     <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/identity-portrait-mobile-still.svg">
     <source media="(max-width: 640px)" srcset="./assets/identity-portrait-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/identity-portrait-still.svg">
-    <img src="./assets/identity-portrait.svg" width="1000" alt="Aman Kumar — AI Engineer and Full-Stack Developer. A large, unchanged natural portrait meets an original flowing current carrying its charcoal and gold colours. Bengaluru; building at SIP; previously AI Engineer Intern at micro1. Face and role remain still and clear; decorative motion can be collapsed or viewed as a still.">
+    <img src="./assets/identity-portrait.svg" width="1000" alt="Aman Kumar — AI Engineer and Full-Stack Developer. A large, unchanged natural portrait meets an original flowing current carrying its charcoal and gold colours. Bengaluru; building at Bosston Group; previously AI Engineer Intern at micro1. Face and role remain still and clear; decorative motion can be collapsed or viewed as a still.">
   </picture>
 </a>
 
@@ -16,7 +16,7 @@
 
 [**Explore the portfolio →**](https://aman-kumar-ai-portfolio.vercel.app) · [**Recruiter quick read**](https://aman-kumar-ai-portfolio.vercel.app/?view=recruiter) · [**One-page ATS résumé · PDF**](https://aman-kumar-ai-portfolio.vercel.app/profile/aman-kumar-resume.pdf)
 
-<sub><strong>AI Engineer & Full-Stack Developer</strong> · AI Developer at Bosston Group · SIP Project Lead Developer Intern · Former micro1 AI Engineer Intern · Bengaluru</sub>
+<sub><strong>AI Engineer & Full-Stack Developer</strong> · AI Developer at Bosston Group · Formerly SIP Project Lead Developer Intern, micro1 AI Engineer Intern · Bengaluru</sub>
 
 </div>
 
@@ -169,7 +169,7 @@ The main site runs as two application replicas behind Nginx, with PostgreSQL, Re
 </details>
 
 **Bosston Group** · AI Developer, Autonomous Systems · Nov 2026–Present<br>
-**SIP Organization** · Project Lead Developer Intern · Jul 2026–Present<br>
+**SIP Organization** · Project Lead Developer Intern · Jul 2026–Nov 2026<br>
 **micro1** · AI Engineer Intern · Aug 2025–Jul 2026<br>
 **Independent AI / ML Developer** · 2025–Present
 
