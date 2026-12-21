@@ -142,6 +142,7 @@ The main site runs as two application replicas behind Nginx, with PostgreSQL, Re
 
 </details>
 
+**Bosston Group** · AI Developer, Autonomous Systems · Nov 2026–Present<br>
 **SIP Organization** · Project Lead Developer Intern · Jul 2026–Present<br>
 **micro1** · AI Engineer Intern · Aug 2025–Jul 2026<br>
 **Independent AI / ML Developer** · 2025–Present
@@ -149,6 +150,7 @@ The main site runs as two application replicas behind Nginx, with PostgreSQL, Re
 <details>
 <summary>Experience, education & supplied credential</summary>
 
+- **Bosston Group:** autonomous systems that manage orders and customer queries, live with real customers at an international tobacco company.
 - **SIP Organization:** AI-powered WhatsApp onboarding, conversational workflows, backend integrations and service delivery.
 - **micro1:** worker orchestration and modular cell components for a self-adaptive AI architecture.
 - **Independent development:** applied LLM products, automation, APIs and training/inference workflows.
